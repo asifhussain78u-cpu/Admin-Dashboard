@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard UI</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo"><i class="fa-solid fa-layer-group"></i> DashUI</div>
+  <div class="nav-icons">
+    <i class="fa-solid fa-bell"></i>
+    <i class="fa-solid fa-gear"></i>
+    <i class="fa-solid fa-user"></i>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <a class="active"><i class="fa-solid fa-chart-line"></i> Overview</a>
+    <a><i class="fa-solid fa-users"></i> Users</a>
+    <a><i class="fa-solid fa-folder"></i> Projects</a>
+    <a><i class="fa-solid fa-envelope"></i> Messages</a>
+    <a><i class="fa-solid fa-shield"></i> Security</a>
+    <a><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat-card">
+        <i class="fa-solid fa-user-plus"></i>
+        <h3>1,240</h3>
+        <p>New Users</p>
+      </div>
+
+      <div class="stat-card">
+        <i class="fa-solid fa-chart-simple"></i>
+        <h3>87%</h3>
+        <p>Growth</p>
+      </div>
+
+      <div class="stat-card">
+        <i class="fa-solid fa-clock"></i>
+        <h3>3.4s</h3>
+        <p>Avg Load</p>
+      </div>
+
+      <div class="stat-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>99.9%</h3>
+        <p>Uptime</p>
+      </div>
+    </section>
+
+    <!-- ACTIVITY -->
+    <section class="activity">
+      <h2>Recent Activity</h2>
+
+      <div class="activity-item">
+        <i class="fa-solid fa-check"></i>
+        <span>User account verified</span>
+      </div>
+
+      <div class="activity-item">
+        <i class="fa-solid fa-upload"></i>
+        <span>New project uploaded</span>
+      </div>
+
+      <div class="activity-item">
+        <i class="fa-solid fa-pen"></i>
+        <span>Profile updated</span>
+      </div>
+
+      <div class="activity-item">
+        <i class="fa-solid fa-trash"></i>
+        <span>Old data removed</span>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2025 DashUI | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
